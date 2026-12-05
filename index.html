@@ -188,6 +188,15 @@ h2 {
   margin: 0 0 18px;
 }
 
+.project-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
 .tags {
   display: flex;
   gap: 7px;
@@ -629,54 +638,80 @@ footer {
 
   <div class="projects">
 
-    <article class="project">
-      <div>
-        <span class="project-category">SEO · Web Management</span>
-        <h3>Tripico Travel</h3>
-        <p>
-          SEO activities, WordPress content management and
-          website performance analysis for a travel brand.
-          Working with search visibility, content optimisation
-          and editorial planning.
-        </p>
-        <div class="tags">
-          <span class="tag">SEO</span>
-          <span class="tag">WordPress</span>
-          <span class="tag">Google Search Console</span>
-        </div>
-      </div>
-      <a class="text-link" href="https://tripicotravel.com/" target="_blank" rel="noopener noreferrer">Visit website ↗</a>
-       <a class="text-link" href="https://tripicotravel.com/gran-canaria-carnival-a-celebration-beyond-compare/"
-       target="_blank" rel="noopener noreferrer">
-        Read my article ↗
-    </a>
-    </article>
+    
+<article class="project">
+  <img
+    class="project-image"
+    src="images/gran-canaria-carnival.jpg"
+    alt="Gran Canaria Carnival parade featuring an elaborate silver costume and colourful confetti">
 
-    <article class="project">
-      <div>
-        <span class="project-category">Academic Project · Communication Strategy</span>
-        <h3>LM-43 Brand Identity & Communication Strategy</h3>
-        <p>
-          Collaborative project focused on building and strengthening
-          the identity of the Digital Humanities Master's degree.
-          The work included document analysis, student perception
-          research, competitor benchmarking and the development
-          of a social media communication plan, including an
-          Instagram prototype.
-        </p>
-        <div class="tags">
-          <span class="tag">Content Strategy</span>
-          <span class="tag">Brand Identity</span>
-          <span class="tag">Social Media</span>
-          <span class="tag">Research</span>
-        </div>
-      </div>
-      <a class="text-link"
-         href="assets/content-strategy-lm43.pdf"
-         target="_blank" rel="noopener noreferrer">
-        View project presentation ↗
-      </a>
-    </article>
+  <div>
+    <span class="project-category">SEO · Web Management</span>
+    <h3>Tripico Travel</h3>
+    <p>
+      SEO activities, WordPress content management and
+      website performance analysis for a travel brand.
+      Working with search visibility, content optimisation
+      and editorial planning.
+    </p>
+
+    <div class="tags">
+      <span class="tag">SEO</span>
+      <span class="tag">WordPress</span>
+      <span class="tag">Google Search Console</span>
+      <span class="tag">Content Writing</span>
+    </div>
+  </div>
+
+  <div>
+    <a class="text-link" href="https://tripicotravel.com/"
+       target="_blank" rel="noopener noreferrer">
+      Visit website ↗
+    </a>
+    <br><br>
+    <a class="text-link"
+       href="https://tripicotravel.com/gran-canaria-carnival-a-celebration-beyond-compare/"
+       target="_blank" rel="noopener noreferrer">
+      Read my article ↗
+    </a>
+  </div>
+</article>
+
+
+    
+<article class="project">
+  <img
+    class="project-image"
+    src="images/content-strategy-lm43.png"
+    alt="Cover slide of the LM-43 Communication and Social Media Marketing presentation">
+
+  <div>
+    <span class="project-category">Academic Project · Communication Strategy</span>
+    <h3>LM-43 Brand Identity & Communication Strategy</h3>
+    <p>
+      Collaborative project focused on building and strengthening
+      the identity of the Digital Humanities Master's degree.
+      The work included document analysis, student perception
+      research, competitor benchmarking and the development
+      of a social media communication plan, including an
+      Instagram prototype.
+    </p>
+
+    <div class="tags">
+      <span class="tag">Content Strategy</span>
+      <span class="tag">Brand Identity</span>
+      <span class="tag">Social Media</span>
+      <span class="tag">Research</span>
+    </div>
+  </div>
+
+  <a class="text-link"
+     href="assets/content-strategy-lm43.pdf"
+     target="_blank" rel="noopener noreferrer">
+    View project presentation ↗
+  </a>
+</article>
+
 
   </div>
 </section>
